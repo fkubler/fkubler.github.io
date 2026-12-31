@@ -77,6 +77,26 @@ pre{margin:.5rem 0 0;padding:1rem;border:1px solid var(--line);border-radius:4px
   note        = {Available at \url{https://fkubler.github.io/ai-proofs/}. Lean code: \url{https://github.com/fkubler/bewley-equilibria-lean}}
 }</code></pre>
 </article>
+
+<article>
+<h2>Tractability of testable restrictions on the equilibrium correspondence</h2>
+<p class="meta">December 31, 2026</p>
+<p>Equilibrium theory restricts how prices can vary with endowments, even if individual choices are not observed. We ask when these restrictions can be checked efficiently as the number of observations grows, for fixed numbers of at least two consumers and at least two goods. Suppose first that individual incomes are observed. With two consumers and two goods we give a polynomial-time test, which also recovers individual choices or explains why none exist. With three or more consumers, or with four or more goods, the problem is NP-complete. Under additive or expected utility it is NP-complete already for two consumers and three goods. Suppose next that incomes are unobserved and that consumers maximize strictly concave expected utility with given common beliefs. A simple ordering of prices and aggregate endowments is then the only restriction if there are two states and at least two consumers, or at least as many consumers as observations. For a fixed number of at least two consumers and three or more states, the problem is again NP-complete.</p>
+<ul>
+<li><a href="tractability-testable-restrictions.pdf">Paper (PDF)</a><span>93 pages, with all proofs in the appendix</span></li>
+<li><a href="https://github.com/fkubler/testable-restrictions-lean">Lean code on GitHub</a><span>Lean 4 formalization of the main results. It takes two standard results from complexity theory as given, and some parts are proved only in the paper; the readme lists these.</span></li>
+</ul>
+<h3>Cite this paper</h3>
+<pre><code>@techreport{kubler2026tractability,
+  author      = {K{\"u}bler, Felix},
+  title       = {Tractability of Testable Restrictions on the Equilibrium Correspondence},
+  institution = {University of Zurich},
+  type        = {Working Paper},
+  year        = {2026},
+  month       = dec,
+  note        = {Available at \url{https://fkubler.github.io/ai-proofs/}. Lean code: \url{https://github.com/fkubler/testable-restrictions-lean}}
+}</code></pre>
+</article>
 </main>
 </body>
 </html>
